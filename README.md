@@ -1,52 +1,94 @@
-# 🌐 Revive – Revolutionizing Disaster Management
-
-> A project by Team **Matrix Infinity** for the **Google Solutions Challenge**
-
-## 🚨 Problem Statement
-
-Disaster response agencies in India lack effective systems to gather and act on real-time data during disaster times. This inadequacy leads to loss of human life as well as irreparable damage. A Solution is required which enables rescue teams to communicate effectively even during disasters to save lives efficiently.
-
-## 💡 Our Solution – Revive
-
-**Revive** is a hybrid disaster management solution that:
-- Aggregates real-time data from social media, news, and public reports
-- Enables real-time data transmission through emergency-ready communication nodes
-- Provides rescue teams with a live dashboard to monitor and manage disaster responses
-- Allows civilians to report events, request supplies, and send SOS signals during disaster
-- Facilitates public donations and logistics coordination
+# 🌐 Revive – Intelligent Disaster Response & Communication Platform  
+*A project by Team Matrix Infinity*  
 
 ---
 
-## 🔁 Three-Phase Disaster Coverage
+## 🚨 The Challenge  
+India faces recurring challenges in disaster management due to:  
+- Lack of **real-time, reliable situational awareness**  
+- **Communication breakdowns** during network outages  
+- **Inefficient coordination** between agencies and civilians  
 
-### 🟩 Pre-Disaster
-- Social media and news scraping
-- AI-powered disaster-type and location categorization
-- Rescue dashboard for early alerts
-
-### 🟧 Mid-Disaster
-- Revive communication units deployed
-- Civilians report and request via mobile interface
-- Data sent over LoRa mesh network through access points
-
-### 🟥 Post-Disaster
-- Continued data aggregation
-- Crowd-sourced damage reports
-- Donation tracking and logistics for efficient recovery
+These gaps result in **delayed rescue operations**, **avoidable fatalities**, and **unmanaged relief efforts**.  
 
 ---
 
-## 🔧 Technical Architecture
-![Revive architecture](revive-architecture.png)
+## 💡 Our Vision – Revive  
+**Revive** is an **AI-driven, IoT-enabled disaster management ecosystem** that ensures **uninterrupted communication, intelligent data analysis, and coordinated relief efforts** before, during, and after disasters.  
 
-- ⚛️ **React.js** – For building dynamic and responsive user interfaces for the web dashboard and mobile-friendly views.
-- 🌐 **Express.js** – Backend API server to handle requests, integrate data pipelines, and manage communication between frontend and database.
-- 🍃 **MongoDB** – NoSQL database to store real-time disaster reports, user requests, news data, and donation records.
-- 🗺️ **Google Maps API** – To visualize disaster locations, live reports, and rescue efforts on an interactive map interface.
-- 🤖 **Gemini AI (by Google)** – For advanced natural language understanding and data extraction from image and videos, and to categorize and tag disaster-related content from social media and news feeds.
-
+**Key Capabilities**:  
+- 🌍 **Multi-Source Live Data Aggregation**: Scrapes and processes information from **social media, news portals, and civilian reports** in real-time.  
+- 🤖 **AI-Powered Intelligence**: Uses **NLP & Computer Vision** to analyze text, images, and videos, classify disaster types, detect affected regions, and prioritize urgent cases.  
+- 📡 **IoT-Based Communication Backbone**: Deployable **LoRa mesh network nodes** ensure data and SOS requests are transmitted even when internet and cellular services are unavailable.  
+- 🗺️ **Rescue Command Dashboard**: Real-time visualization of affected areas, rescue team locations, supply chain updates, and civilian distress signals.  
+- 💰 **Relief & Logistics Management**: Tracks donations, resources, and supply distribution for transparent recovery operations.  
 
 ---
+
+## 🔁 Three-Phase Operational Model  
+
+### 🟩 **Pre-Disaster Preparedness**  
+- **Predictive Data Analysis** from historical disaster datasets  
+- **Automated Web Scraping** of news and social feeds for early warnings  
+- **AI-Driven Disaster Classification** by type, scale, and probable impact  
+- Instant **alerts to rescue agencies** with location-based insights  
+
+### 🟧 **Mid-Disaster Response**  
+- **Deployment of Revive IoT Communication Units** to restore field connectivity  
+- Civilians send **SOS alerts, supply requests, and geotagged images** via mobile/web interface  
+- **LoRa Mesh Networking** relays critical data to command centers  
+- **AI Prioritization Engine** ranks requests based on urgency, location, and severity  
+
+### 🟥 **Post-Disaster Recovery**  
+- **Crowdsourced Damage Mapping** with AI-enhanced geospatial analysis  
+- **Ongoing Situation Monitoring** through web scraping and IoT sensor updates  
+- **Donation & Resource Tracking** for transparent relief distribution  
+- **Performance Analytics** to evaluate disaster response efficiency  
+
+---
+
+## 🧠 Technical Intelligence & Architecture  
+
+### **AI & Machine Learning**  
+- **Natural Language Processing (NLP)** to extract location and event details from text-based sources  
+- **Computer Vision Models** to analyze images and videos from social media and civilian uploads  
+- **Reinforcement Learning for Resource Allocation** to optimize supply delivery routes  
+- **Disaster Category Classifier** trained on historical datasets for accurate event tagging  
+
+### **Data Aggregation & Web Scraping**  
+- **Multi-Platform Scraping Pipelines** for Twitter, Instagram, news portals  
+- **Automated Content Filtering** to remove noise and irrelevant data  
+- **Real-Time Data Stream Processing** for instant dashboard updates  
+
+### **IoT Communication Network**  
+- **LoRa Mesh Nodes** for decentralized disaster-time communication   
+- **Field-Deployable Revive Nodes** to connect remote nodes via mesh network 
+
+---
+
+## ⚙️ Technology Stack  
+
+| Category | Technologies |
+|----------|--------------|
+| **Frontend** | ⚛️ React.js, Tailwind CSS |
+| **Backend** | 🌐 Express.js, Node.js |
+| **Database** | 🍃 MongoDB |
+| **Mapping** | 🗺️ Google Maps API |
+| **AI/ML** | 🤖 Gemini AI, TensorFlow, OpenCV, NLP pipelines |
+| **Web Scraping** | 🕸️ Selenium, Instaloader, BeautifulSoup |
+| **IoT & Communication** | 📡 LoRa Mesh Network, ESP32-based Communication Units |
+
+---
+
+## 📂 Repository Structure  
+
+| Directory | Description |
+| --------- | ----------- |
+| `/api`    | Backend code with Express.js and MongoDB integration |
+| `/client` | Frontend code built using React.js |
+
+---
+
 
 ## 📸 Screenshots
 ![model](model.png)
